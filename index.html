@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>パートさんの出勤管理（試作）</title>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="trial">試作です。名前・時給・勤務はすべて架空で、このブラウザの中だけに保存します。本物の情報は入れないでください。<button id="reset">見本にもどす</button><br><label>見え方をためす <select id="me"></select></label></div>
+<header><div class="head"><b>パートさんの出勤管理</b><nav>
+  <a href="#plan">予定表</a><a href="#year">年間の見込み</a><a href="#set" id="navSet">設定</a><a href="rules.html">制度のルール</a></nav></div></header>
+<main id="app"></main>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="calc.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
